@@ -26,7 +26,7 @@ export default function Register() {
     setLoading(true);
 
     try {
-      console.log("formdata: ", form);
+      // console.log("formdata: ", form);
       const response = await registerUser(form);
       
       if (response.success) {

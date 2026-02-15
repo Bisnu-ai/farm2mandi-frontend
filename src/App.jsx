@@ -8,7 +8,8 @@ import Register from './pages/Register';
 import Dashboard from './pages/Dashboard';
 import How from './pages/How'
 import Footer from './components/Footer';
-import Login from './pages/login';
+import Login from "./pages/Loginn";
+
 
 // Loading component
 function Loading() {
@@ -26,9 +27,9 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/register" element={<Register />} />
-          <Route path="/login" element={<Login/>}
+          <Route path="/login" element={<Login />} />
           <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/how" element={<How/> } />
+          <Route path="/how" element={<How />} />
         </Routes>
       </Suspense>
        <Footer/>

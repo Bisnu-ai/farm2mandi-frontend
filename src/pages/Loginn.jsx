@@ -25,7 +25,7 @@ export default function Login() {
       if(response.success) {
         localStorage.setItem("token", response.data.token);
         localStorage.setItem("user", JSON.stringify(response.data));
-        console.log("login respone: ", response);
+        // console.log("login respone: ", response);
         navigate("/dashboard");
       }
       
