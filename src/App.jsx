@@ -4,10 +4,11 @@ import { lazy, Suspense } from 'react';
 // Import pages directly (more reliable than lazy loading for debugging)
 import Home from './pages/Home';
 import Register from './pages/Register';
-import Login from './pages/login';
+
 import Dashboard from './pages/Dashboard';
 import How from './pages/How'
 import Footer from './components/Footer';
+import Login from './pages/login';
 
 // Loading component
 function Loading() {
@@ -25,7 +26,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/register" element={<Register />} />
-          <Route path="/login" element={<Login />} />
+          <Route path="/login" element={<Login/>}
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/how" element={<How/> } />
         </Routes>
